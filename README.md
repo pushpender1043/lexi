@@ -1,22 +1,36 @@
 <div align="center">
 
-<img src="public/icon.svg" alt="Lexi: Your AI SoulSync" width="84" height="84" />
+<img src="docs/screenshots/cover-banner.jpg" alt="Lexi: Your AI SoulSync — Cover Banner" width="100%" />
+
+<br />
+
+<img src="public/icon.svg" alt="Lexi Mascot Icon" width="68" height="68" />
 
 # Lexi: Your AI SoulSync
 
 **Hyper-personalized AI virtual companion & daily habit accountability platform**  
-*Emotional intelligence, multimodal Hinglish/Hindi/English chat, live voice calls, hydration & streak tracking, and WebGPU liquid-glass aesthetics.*
+*Emotional intelligence · Script-mirrored Hinglish/Hindi/English chat · Live voice calls · Streak & hydration tracking · WebGPU liquid-glass UI*
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Express](https://img.shields.io/badge/Express-4.21-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
-[![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![Tests](https://img.shields.io/badge/Tests-60%20Passing-4CB782?style=flat-square)](#testing--verification)
+<p align="center">
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5.8" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" /></a>
+  <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-4.21-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express 4" /></a>
+  <a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
+  <a href="#testing--verification"><img src="https://img.shields.io/badge/Tests-60%20Passing-4CB782?style=for-the-badge&logo=checkmarx&logoColor=white" alt="60 Tests Passing" /></a>
+</p>
 
-<br />
-
-<img src="docs/screenshots/hero-preview.png" alt="Lexi AI SoulSync Dark Frosted Glass Dashboard" width="100%" />
+<p align="center">
+  <a href="#visual-showcase">Screenshots</a> •
+  <a href="#key-features">Features</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#tech-stack">Tech Stack</a> •
+  <a href="#api-reference">API</a> •
+  <a href="#security--privacy">Security</a> •
+  <a href="#getting-started">Setup</a> •
+  <a href="#deployment">Deployment</a> •
+  <a href="#testing--verification">Testing</a>
+</p>
 
 </div>
 
@@ -24,59 +38,90 @@
 
 ## Overview
 
-**Lexi: Your AI SoulSync** blends an emotionally responsive AI companion with a disciplined daily habit, hydration, and routine tracker. Instead of passive checklists, your companion adapts to your chosen relationship dynamic (*Sweet & Loving*, *Playful Bestie*, *Disciplined Coach*, or *Calm Soulmate*), remembers personal context in a dedicated Memory Vault, reacts to your streak momentum with live mood & affection telemetry, and supports real-time voice conversations with audio visualization.
+**Lexi: Your AI SoulSync** pairs an emotionally adaptive AI companion with a disciplined daily habit, hydration, and routine accountability workspace. Rather than static checklists, your companion responds to your daily momentum with evolving mood & affection telemetry, adapts to your chosen relationship dynamic, remembers personal facts inside a dedicated **Memory Vault**, mirrors your language and script naturally across **English**, **Roman Hinglish**, and **Devanagari Hindi**, and talks with you in real time via **Live Voice Calls**.
+
+Built on a custom **Specular Liquid-Glass Design System** layered over a live interactive **WebGPU `AeroShards`** canvas (with automatic 2D particle fallback), every surface balances depth, readability, and tactile responsiveness across desktop and mobile.
 
 ---
 
 ## Visual Showcase
 
-### Full Bento Dashboard & Interactive WebGPU Canvas
-> Specular obsidian-slate frosted glass cards layered over real-time interactive WebGPU `AeroShards` geometry with automatic 2D Canvas fallback.
+### Main Dashboard & Floating Liquid-Glass Navigation
+> Deep frosted obsidian-slate glass cards (`backdrop-filter: blur(40px–52px)`), floating pill navigation rail, live streak rhythm tiles, hydration progress meter, and real-time companion mood feedback.
 
-<img src="docs/screenshots/bento-overview.png" alt="Full 6-Card Bento Grid Overview" width="100%" />
+<div align="center">
+  <img src="docs/screenshots/hero-preview.png" alt="Lexi AI SoulSync Main Dark Frosted Glass Dashboard" width="100%" />
+</div>
 
-### Dark & Light Frosted Glass Themes
+<br />
+
+### Full 6-Card Bento Grid & Interactive WebGPU `AeroShards`
+> Generous spacing lets the real-time 3D glass shards refract subtly between Daily Streak, Today's Habits, Hydration, Companion Mood, Quick Actions, and Daily Reflection cards.
+
+<div align="center">
+  <img src="docs/screenshots/bento-overview.png" alt="Full 6-Card Bento Grid over WebGPU AeroShards" width="100%" />
+</div>
+
+<br />
+
+### Adaptive Dark & Light Frosted Glass Themes
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <strong>Dark Smoked Liquid Glass</strong><br /><br />
-      <img src="docs/screenshots/dashboard-dark.png" alt="Dark Mode Frosted Glass Theme" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <strong>Light Lavender Frosted Glass</strong><br /><br />
-      <img src="docs/screenshots/dashboard-light.png" alt="Light Mode Frosted Glass Theme" width="100%" />
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th width="50%" align="center">Dark Smoked Liquid Glass</th>
+      <th width="50%" align="center">Light Lavender Frosted Glass</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/dashboard-dark.png" alt="Dark Mode Smoked Glass Cards" width="100%" />
+        <sub>Cool obsidian-indigo smoked frost with specular top highlights</sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/dashboard-light.png" alt="Light Mode Lavender Frosted Glass Cards" width="100%" />
+        <sub>Airy daylight lavender glass with crisp violet contrast</sub>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 ---
 
 ## Key Features
 
-### 1. Emotionally Responsive Companion & Persona Engine
-- **4 Distinct Relationship Dynamics:** Switch seamlessly between *Sweet & Loving*, *Playful Teasing*, *Disciplined Coach*, and *Calm Soulmate* — each enforcing strict persona boundaries and tone consistency.
-- **Script-Mirrored Multilingual Chat:** Automatically detects and mirrors **Devanagari Hindi**, **Roman Hinglish**, and **English**, with accurate masculine/feminine Hindi grammatical agreement based on companion gender.
-- **Dynamic Mood & Affection System:** Tracks companion mood (`ecstatic`, `loving`, `happy`, `neutral`, `annoyed`, `angry`), affection score (`0–100`), and playful *nakhre* level in response to habit wins, missed goals, and conversations.
-- **Automatic Habit Detection in Chat:** Saying *"Just finished gym and drank water"* naturally detects and logs habit progress right from conversation.
+### 1. Emotionally Adaptive Persona & Relationship Dynamics
+Customize your companion's name, gender, voice, and conversational personality anytime from Settings:
+
+| Relationship Dynamic | Tone & Accountability Style | Romantic Pet Names |
+| :--- | :--- | :---: |
+| **Sweet & Loving** (`sweet_loving`) | Warm, affectionate partner encouragement and gentle check-ins | Allowed |
+| **Playful Teasing** (`playful_teasing`) | High-energy bestie banter, witty nudges, and playful accountability | Forbidden |
+| **Disciplined Coach** (`disciplined_coach`) | Direct, execution-focused habit coaching with zero fluff | Forbidden |
+| **Calm Soulmate** (`calm_soulmate`) | Grounded, mindful presence focused on mental clarity and balance | Gentle |
+
+- **Script-Mirrored Multilingual Chat:** Detects and mirrors **Devanagari Hindi**, **Roman Hinglish**, and **English** with accurate masculine/feminine Hindi grammatical agreement matching your companion's gender.
+- **Dynamic Mood & Affection Engine:** Updates mood (`ecstatic`, `loving`, `happy`, `neutral`, `annoyed`, `angry`), affection score (`0–100`), and *nakhre* level (`0–5`) based on completed habits, hydration logs, and conversations.
+- **Conversational Habit Logging:** Mentioning *"Finished my morning gym and drank water"* in chat or during a voice call automatically detects and updates the matching habit.
 
 ### 2. Daily Habit, Streak & Hydration Accountability
-- **Timezone-Aware Streak Engine:** Accurate `YYYY-MM-DD` date tracking across IANA timezones with Monday-start weekly rhythm tiles, crucial-habit streak validation, and future-day protection.
-- **Interactive Hydration Tracker:** One-tap `+250ml` quick logging with animated liquid-level fill, confetti celebrations, and Firestore-synced `waterLogs`.
-- **Trends & Analytics:** Visual completion trends, weekly consistency charts (`Recharts`), and daily reflections.
+- **Timezone-Aware Streak Engine:** Uses IANA timezone `YYYY-MM-DD` date strings, Monday-start weekly rhythm tiles, leap-year-safe date shifting, crucial-habit streak validation, and strict future-day protection.
+- **Interactive Hydration Tracker:** One-tap `+250ml` quick logging with spring-animated liquid level fill, confetti burst rewards, and Firestore-persisted `waterLogs`.
+- **Trends & Analytics (`StatsView`):** Category completion breakdowns and daily consistency charts built with `Recharts`.
 
-### 3. Live Voice Calls & Resilient Dual-Layer TTS
-- **Interactive Live Voice Call Modal:** Real-time speech recognition (`en-IN` tuned for Hinglish & English), live 16-band Web Audio API microphone frequency equalizer, and call history summaries.
-- **Gemini TTS + Web Speech Fallback:** Server-side Gemini neural voice synthesis (`Kore`, `Aoede`, `Leda`, `Zephyr`, `Puck`, `Fenrir`) with in-memory audio caching, secondary model fallback, and automatic quota-aware fallback to browser Speech Synthesis.
+### 3. Live Voice Calls & Resilient Dual-Layer Speech
+- **Real-Time Voice Call Modal (`LiveCallModal`):** Continuous `SpeechRecognition` (`en-IN` tuned for Hinglish & English phonetics), live 16-band Web Audio API `AnalyserNode` microphone equalizer, live captions toggle, **barge-in interruption detection**, and saved call summaries.
+- **Server-Side Neural TTS + Graceful Fallback:** Uses Gemini neural voices (`Kore`, `Aoede`, `Leda`, `Zephyr`, `Puck`, `Fenrir`) with an in-memory audio cache, secondary TTS model failover, and a quota-aware cooldown circuit breaker that switches seamlessly to browser `SpeechSynthesis` when free-tier limits are reached.
 
 ### 4. Memory Vault & Ecosystem Sync
-- **Personal Memory Vault:** Curated facts categorized by `health`, `exam`, `preference`, `relationship`, and `goal` that enrich every chat and voice call.
-- **Schedule & Reminder Sync:** Track upcoming exams, meetings, workouts, and device alarms with proactive companion nudges (`miss_you`, `habit_reminder`, `calendar_alert`).
+- **Personal Memory Vault:** View, add, or remove personal facts learned across chats (`health`, `exam`, `preference`, `relationship`, `goal`) that automatically ground future conversations.
+- **Schedule & Proactive Nudges:** Track upcoming exams, meetings, workouts, and device alarms with context-aware proactive reminders (`miss_you`, `habit_reminder`, `calendar_alert`, `morning_checkin`).
 
 ### 5. Liquid-Glass Design System & Typography
-- **Custom Frosted Glass Surfaces:** Layered specular highlights, `backdrop-filter: blur(40px–52px)`, cool slate-indigo obsidian dark mode, and lavender daylight mode.
-- **Editorial Font Pairing:** `Bricolage Grotesque` display headings, `Plus Jakarta Sans` UI copy, and `JetBrains Mono` tabular numerals.
-- **Adaptive Responsive Navigation:** Floating liquid-glass desktop navigation rail and detached-orb floating mobile dock.
+- **Specular Glass Primitives:** Layered specular rim highlights, `isolation: isolate`, and `backdrop-filter: blur(40px–52px)` with production-minifier-safe CSS ordering.
+- **Editorial Typography Hierarchy:** `Bricolage Grotesque` for expressive headings, `Plus Jakarta Sans` for crisp UI body copy, and `JetBrains Mono` with `tabular-nums` for streaks, timestamps, and metrics.
+- **Responsive Dual Navigation:** Floating pill desktop header rail (`Header`) paired with a detached-orb floating glass mobile dock (`BottomTabBar`).
 
 ---
 
@@ -85,28 +130,50 @@
 ```mermaid
 flowchart LR
   subgraph Client["React 19 + Vite + Tailwind v4 SPA"]
-    UI["Views & Glass UI<br/>(Dashboard, Chat, Habits, Trends, Calls)"]
-    WebGPU["WebGPU AeroShards<br/>(+ Particle Fallback)"]
-    Voice["Web Audio Equalizer<br/>SpeechRecognition + TTS Player"]
-    FBClient["Firebase SDK<br/>(Auth + Real-time Firestore Sync)"]
+    UI["Glass UI Views<br/>(Dashboard · Chat · Habits · Trends · Calls)"]
+    BG["WebGPU AeroShards<br/>(+ 2D Particle Fallback)"]
+    Voice["Web Audio 16-Band Equalizer<br/>SpeechRecognition + TTS Player"]
+    FB["Firebase Client SDK<br/>(Auth + Real-Time Firestore Listeners)"]
   end
 
-  subgraph Server["Express + TypeScript API Server (server.ts)"]
-    Sec["Security Middleware<br/>(CSP, HSTS, Sliding-Window Rate Limit, Token Verify, Zod)"]
-    Persona["Persona & Prompt Shield Engine<br/>(src/lib/persona.ts)"]
-    Fallback["Model Failover + TTS Cache<br/>& Quota Circuit Breaker"]
+  subgraph Server["Express + TypeScript Server (server.ts)"]
+    MW["Security Layer<br/>(CSP · HSTS · Rate Limiter · Bearer Verify · Zod)"]
+    PE["Persona & Prompt Shield Engine<br/>(src/lib/persona.ts)"]
+    CB["Model Failover · TTS Cache<br/>& Quota Circuit Breaker"]
   end
 
   subgraph Cloud["Cloud Services"]
-    Gemini["Gemini API<br/>(Chat, Proactive, Call Turns, Neural TTS)"]
-    Firestore["Cloud Firestore<br/>(/users/{uid}/** Isolated Collections)"]
+    Gemini["Gemini API<br/>(Chat · Proactive · Call Turns · Neural TTS)"]
+    Firestore["Cloud Firestore<br/>(/users/{uid}/** Isolated Data)"]
   end
 
-  UI --> Sec
-  Voice --> Sec
-  UI --> FBClient
-  FBClient <--> Firestore
-  Sec --> Persona --> Fallback <--> Gemini
+  UI --> MW
+  Voice --> MW
+  UI --> FB
+  FB <--> Firestore
+  MW --> PE --> CB <--> Gemini
+```
+
+### Live Voice & Chat Request Flow
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant SPA as React SPA
+  participant API as Express /api/*
+  participant AI as Gemini API
+  participant DB as Cloud Firestore
+
+  User->>SPA: Sends message or speaks on Live Call
+  SPA->>API: POST /api/chat or /api/call-turn (Bearer ID Token)
+  API->>API: Rate-limit + Verify UID + Zod validate + Prompt shield
+  API->>AI: Generate structured JSON reply (with model failover)
+  AI-->>API: { reply, moodUpdate, detectedHabitAction, newMemory }
+  API-->>SPA: Sanitized JSON payload
+  SPA->>DB: Real-time sync (messages, mood, habits, memories)
+  SPA->>API: POST /api/tts (skipped during active quota cooldown)
+  API-->>SPA: Cached / generated audioBase64 or browser fallback signal
+  SPA-->>User: Plays voice audio & updates frosted glass UI
 ```
 
 ---
@@ -117,9 +184,9 @@ flowchart LR
 | :--- | :--- |
 | **Frontend** | React 19, TypeScript 5.8, Vite 6, Tailwind CSS v4, Motion (`motion/react`), Lucide Icons, Recharts, Canvas Confetti |
 | **Graphics & Audio** | WebGPU (`vgpu` / WGSL `AeroShards`), Web Audio API (`AnalyserNode`), Web Speech API (`SpeechRecognition` & `SpeechSynthesis`) |
-| **Backend** | Node.js 22, Express 4, `tsx`, Zod v4 request validation, `@google/genai` SDK |
-| **Database & Auth** | Firebase Authentication (Google OAuth + Guest/Anonymous) & Cloud Firestore real-time listeners |
-| **Testing & Build** | Node Test Runner (`tsx --test`), Vite Production Bundler, `esbuild` server bundler |
+| **Backend** | Node.js 22, Express 4, `tsx`, Zod v4 schema validation, `@google/genai` SDK |
+| **Auth & Database** | Firebase Authentication (Google OAuth + Guest/Anonymous) & Cloud Firestore real-time subscriptions |
+| **Tooling & Testing** | Node Test Runner (`tsx --test`), Vite Production Bundler, `esbuild` Server Bundler |
 
 ---
 
@@ -127,75 +194,93 @@ flowchart LR
 
 ```text
 .
-├── server.ts                     # Express API server, security headers, rate limiter, Gemini proxy & Vite middleware
-├── index.html                    # Entry HTML with Google Fonts & OpenGraph metadata
-├── firestore.rules               # Owner-isolated Firestore security rules & schema validators
+├── server.ts                     # Express API server, OWASP security headers, rate limiter, Gemini proxy & Vite middleware
+├── index.html                    # HTML entry point with Google Fonts & OpenGraph metadata
+├── firestore.rules               # Owner-isolated Firestore security rules & document schema validators
 ├── firebase-blueprint.json       # Complete Firestore entity & collection schema specification
-├── security_spec.md              # Security invariants & attack-vector defense matrix
+├── security_spec.md              # Security invariants & 12-vector attack defense matrix
 ├── docs/
-│   └── screenshots/              # Verified application screenshots for documentation
+│   └── screenshots/              # Cover banner & verified application screenshots
 ├── public/
-│   ├── icon.svg                  # App icon
+│   ├── icon.svg                  # App mascot icon
 │   └── manifest.json             # Web App Manifest (PWA metadata)
 ├── src/
-│   ├── App.tsx                   # Application shell, state orchestration & Firestore real-time subscriptions
-│   ├── index.css                 # Tailwind v4 theme tokens & liquid-glass utility classes
+│   ├── App.tsx                   # App shell, state orchestration, theme toggle & Firestore listeners
+│   ├── index.css                 # Tailwind v4 tokens & specular liquid-glass utilities
 │   ├── types.ts                  # Shared TypeScript interfaces
 │   ├── lib/
-│   │   ├── firebase.ts           # Firebase Auth, Firestore CRUD/subscriptions & GDPR account erasure
-│   │   ├── persona.ts            # Dynamic companion persona prompts, script detection & offline fallbacks
-│   │   └── moods.tsx             # Companion mood context & transient reaction state
+│   │   ├── firebase.ts           # Firebase Auth, Firestore CRUD/subscriptions, authFetch & GDPR erasure
+│   │   ├── persona.ts            # Persona system prompts, Hindi grammar rules, script detection & fallbacks
+│   │   └── moods.tsx             # Companion mood context & transient reactions
 │   ├── utils/
 │   │   ├── speech.ts             # Dual-layer Gemini TTS / Web Speech player, cooldown guard & mic equalizer
-│   │   ├── streak.ts             # Timezone-aware streak & weekly rhythm calculator
+│   │   ├── streak.ts             # Timezone-aware YYYY-MM-DD streak & weekly rhythm calculator
 │   │   └── id.ts                 # Collision-safe ID generation & deduplication helpers
 │   └── components/
-│       ├── AeroShards.tsx        # Interactive WebGPU glass shard background
+│       ├── AeroShards.tsx        # Real-time WebGPU glass shard background
 │       ├── AtmosphericBackground.tsx
 │       ├── Header.tsx            # Floating liquid-glass desktop navigation bar
 │       ├── BottomTabBar.tsx      # Floating liquid-glass mobile dock + call orb
-│       ├── DashboardView.tsx     # Bento dashboard (Streak, Habits, Hydration, Mood, Quick Actions, Reflection)
+│       ├── DashboardView.tsx     # 6-card Bento dashboard (Streak, Habits, Hydration, Mood, Actions, Reflection)
 │       ├── ChatView.tsx          # Multimodal companion chat with voice input & message search
-│       ├── TodosView.tsx         # Habit manager with categories, increments & crucial flags
-│       ├── StatsView.tsx         # Weekly trends & hydration/habit analytics
+│       ├── TodosView.tsx         # Habit tracker with categories, increments & crucial flags
+│       ├── StatsView.tsx         # Weekly trends & category consistency charts
 │       ├── CallsView.tsx         # Voice call history & replayable summaries
-│       ├── LiveCallModal.tsx     # Real-time voice call experience with live equalizer
+│       ├── LiveCallModal.tsx     # Live voice call experience with 16-band equalizer & barge-in
 │       ├── MemoryVaultView.tsx   # Learned companion memory manager
 │       ├── EcosystemSyncView.tsx # Calendar & alarm routine sync
-│       ├── SettingsModal.tsx     # Companion persona, voice, schedule, theme & privacy controls
+│       ├── SettingsModal.tsx     # Persona, voice, schedule, theme & privacy controls
 │       ├── LoginModal.tsx        # Google OAuth, Email & Guest sign-in modal
 │       └── ui/                   # Reusable GlassCard, GlassButton, ProgressRing, Chip, Modal, Skeleton
 └── tests/
     ├── api-security.test.ts      # Live API, rate limit, CSP, IDOR, Zod & TTS contract tests
-    ├── client-state.test.ts      # State deduplication, mood normalization & zero-value invariant tests
+    ├── client-state.test.ts      # State deduplication, stripUndefined, mood & zero-value invariant tests
     ├── persona.test.ts           # Prompt shielding, gender grammar & relationship dynamic tests
     └── streak-and-data.test.ts   # Timezone date shifting, weekly rhythm & streak calculation tests
 ```
 
 ---
 
+## Firestore Data Model
+
+Every user's data is strictly partitioned beneath `/users/{userId}/**`:
+
+| Collection Path | Document Schema | Purpose |
+| :--- | :--- | :--- |
+| `/users/{userId}` | `UserProfile` | User preferences, companion persona, voice config, timezone, streak stats |
+| `/users/{userId}/habits/{habitId}` | `Habit` | Daily habits, categories, targets, crucial flags & completion streaks |
+| `/users/{userId}/messages/{messageId}` | `ChatMessage` | Conversation history, voice notes & mood tags |
+| `/users/{userId}/mood/current` | `PartnerMood` | Live companion mood status, affection score (`0–100`) & *nakhre* level |
+| `/users/{userId}/memories/{memoryId}` | `Memory` | Long-term personal facts (`health`, `exam`, `preference`, `relationship`, `goal`) |
+| `/users/{userId}/calls/{callId}` | `CallRecord` | Voice call logs, duration & conversation summaries |
+| `/users/{userId}/events/{eventId}` | `CalendarEvent` | Synced exams, meetings, workouts & device alarms |
+| `/users/{userId}/habitLogs/{date}` | `HabitLog` | Daily `YYYY-MM-DD` completion snapshots for streak calculation |
+| `/users/{userId}/waterLogs/{date}` | `WaterLog` | Daily hydration volume logs in milliliters |
+
+---
+
 ## API Reference
 
-All AI operations execute server-side through `/api/*` so API credentials never reach the browser.
+All AI requests run exclusively server-side through `/api/*` so API keys are never exposed to the client bundle.
 
-| Method | Endpoint | Purpose |
+| Method | Endpoint | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/health` | Server health, uptime, active Gemini model candidates, memory metrics & config check |
-| `POST` | `/api/chat` | Context-aware companion chat with mood updates, habit detection & memory extraction |
-| `POST` | `/api/proactive` | Generates proactive nudges (`miss_you`, `habit_reminder`, `calendar_alert`, `morning_checkin`) |
-| `POST` | `/api/call-turn` | Low-latency spoken conversational turns tailored for live voice calls |
-| `POST` | `/api/tts` | Neural TTS synthesis with audio caching, model fallback & quota cooldown reporting |
+| `GET` | `/api/health` | Server uptime, active Gemini model candidates, cooldown status, memory telemetry & config check |
+| `POST` | `/api/chat` | Context-aware companion chat returning reply, mood delta, detected habit action & extracted memory |
+| `POST` | `/api/proactive` | Generates proactive companion nudges (`miss_you`, `habit_reminder`, `calendar_alert`, `morning_checkin`) |
+| `POST` | `/api/call-turn` | Low-latency spoken reply tailored for real-time voice call turns |
+| `POST` | `/api/tts` | Server-side neural TTS with audio caching, secondary model fallback & quota cooldown metadata |
 
 ---
 
 ## Security & Privacy
 
-- **Strict Data Isolation:** All Firestore documents live under `/users/{userId}/**` with `request.auth.uid == userId` enforcement and `allow list: if false` on root `/users`.
-- **Server Hardening:** Enforces `256kb` JSON payload limits, OWASP response headers (`CSP`, `HSTS`, `X-Content-Type-Options`, `X-Frame-Options`, `Permissions-Policy`), sliding-window rate limiting (`60 req/min` per IP, `30 req/min` per UID), Bearer token validation with cross-user IDOR rejection, and Zod schema validation.
-- **Prompt Injection Shielding:** Untrusted chat inputs and memory/event strings are sanitized and wrapped in explicit `<security_boundary>` delimiters.
-- **Right to Erasure:** Built-in account deletion clears all user Firestore subcollections, local storage, and auth credentials.
+- **Owner-Only Firestore Rules:** All document reads and writes require `request.auth != null && request.auth.uid == userId`, strict document ID regex validation (`^[a-zA-Z0-9_\-]+$`), field length/enum enforcement, and `allow list: if false` on root `/users`.
+- **Express Hardening:** `256kb` JSON body cap, OWASP security headers (`CSP`, `HSTS`, `X-Content-Type-Options`, `X-Frame-Options`, `Permissions-Policy`), sliding-window rate limiting (`60 req/min` per IP, `30 req/min` per UID), Bearer token verification with cross-user IDOR rejection (`403`), and strict Zod payload validation (`400`).
+- **Prompt Injection Shielding:** Untrusted chat inputs, transcripts, memories, and calendar details are sanitized and isolated inside `<security_boundary>` XML tags.
+- **GDPR / DPDP Right to Erasure:** One-click account deletion in Settings wipes all Firestore subcollections, root profile document, `localStorage`, and auth credentials.
 
-See [`security_spec.md`](security_spec.md) and [`firestore.rules`](firestore.rules) for full security invariants.
+> Full security invariants and attack-vector test matrix: [`security_spec.md`](security_spec.md) · [`firestore.rules`](firestore.rules)
 
 ---
 
@@ -203,11 +288,11 @@ See [`security_spec.md`](security_spec.md) and [`firestore.rules`](firestore.rul
 
 ### Prerequisites
 - **Node.js** `>= 20` (tested on Node `v22`)
-- **npm** (or compatible package manager)
+- **npm**
 - A **Gemini API Key** (free or billed tier)
-- A configured **Firebase project** (`firebase-applet-config.json`) for Authentication & Cloud Firestore
+- A configured **Firebase project** (`firebase-applet-config.json`) with Authentication (Google + Anonymous) and Cloud Firestore enabled
 
-### 1. Clone & Install
+### 1. Clone & Install Dependencies
 ```bash
 git clone <your-repository-url>
 cd lexi-ai-soulsync
@@ -215,7 +300,7 @@ npm install
 ```
 
 ### 2. Configure Environment Variables
-Copy `.env.example` to `.env` and add your server-side Gemini API key:
+Copy `.env.example` to `.env` and set your server-side Gemini API key:
 ```bash
 cp .env.example .env
 ```
@@ -225,14 +310,14 @@ GEMINI_API_KEY="your_gemini_api_key_here"
 APP_URL="http://localhost:3000"
 ```
 
-### 3. Run Locally (Development)
+### 3. Run in Development Mode
 Starts the Express backend with Vite middleware on `http://localhost:3000`:
 ```bash
 npm run dev
 ```
 
-### 4. Production Build & Start
-Compiles the Vite SPA to `dist/` and bundles `server.ts` to `dist/server.cjs`:
+### 4. Build & Run Production Server
+Builds the Vite frontend into `dist/` and bundles `server.ts` into `dist/server.cjs`:
 ```bash
 npm run build
 npm start
@@ -240,25 +325,41 @@ npm start
 
 ---
 
+## Deployment
+
+Because Lexi includes both a **React/Vite frontend** and an **Express backend (`server.ts`)** serving `/api/chat`, `/api/call-turn`, `/api/tts`, `/api/proactive`, and `/api/health`, deploy it on a platform that runs Node.js backend routes alongside static assets:
+
+### Recommended: Full-Stack Node Hosts (Render, Railway, Fly.io, Google Cloud Run)
+1. **Build Command:** `npm run build`
+2. **Start Command:** `npm start`
+3. **Environment Variables:** Set `GEMINI_API_KEY` (and `NODE_ENV=production`).
+4. **Firebase Authorized Domains:** Add your deployed domain under **Firebase Console → Authentication → Settings → Authorized domains** so Google Sign-In works seamlessly.
+
+### Note on Static/Serverless Hosts (e.g., Vercel)
+Deploying only the Vite `dist/` output will serve the UI, but `/api/*` endpoints (Chat, Live Call, TTS) require routing through a serverless Node adapter (`api/` + `vercel.json`) and setting `GEMINI_API_KEY` in the host's Environment Variables. Verify your deployment by visiting `/api/health` — it should return `{"status":"ok", ...}`.
+
+---
+
 ## Testing & Verification
 
-Run the TypeScript compiler check and full automated test suite (with the server running on port `3000`):
+Run strict TypeScript type-checking and the full automated test suite (with the dev server running on port `3000`):
 
 ```bash
-# Type-check all client and server TypeScript code
+# Type-check client and server code
 npm run lint
 
 # Execute all 4 test suites (60 tests across 23 sub-suites)
 npm test
 ```
 
-### Latest Verified Test Coverage
-| Test Suite | Scope | Status |
+### Test Suite Coverage
+
+| Test Suite | Coverage | Status |
 | :--- | :--- | :---: |
-| `tests/api-security.test.ts` | Health check, OWASP headers, Zod 400 validation, IDOR 403 blocking, guest UID reconciliation, `/api/chat`, `/api/proactive`, `/api/call-turn`, `/api/tts` | Passing |
+| `tests/api-security.test.ts` | Health check, OWASP headers, Zod `400` validation, IDOR `403` blocking, guest UID reconciliation, `/api/chat`, `/api/proactive`, `/api/call-turn`, `/api/tts` | Passing |
 | `tests/client-state.test.ts` | ID deduplication, `stripUndefined`, mood normalization, voice/profile sync & zero-value nullish invariants | Passing |
-| `tests/persona.test.ts` | Prompt injection shielding, Hindi gender grammar, 4 relationship dynamics, voice call constraints & script mirroring | Passing |
-| `tests/streak-and-data.test.ts` | Clean production defaults, timezone `YYYY-MM-DD` calculations, leap-day shifts, weekly rhythm & streak rules | Passing |
+| `tests/persona.test.ts` | Prompt injection shielding, Hindi grammatical gender agreement, 4 relationship dynamics, voice call rules & script mirroring | Passing |
+| `tests/streak-and-data.test.ts` | Clean baseline defaults, IANA timezone `YYYY-MM-DD` calculations, leap-day shifts, weekly rhythm & streak logic | Passing |
 
 ---
 
@@ -270,10 +371,10 @@ npm test
 | `npm run build` | Builds frontend (`vite build`) and bundles Express server (`esbuild`) |
 | `npm start` | Runs the compiled production server (`node dist/server.cjs`) |
 | `npm run lint` | Runs strict TypeScript type-checking (`tsc --noEmit`) |
-| `npm test` | Runs all unit, persona, streak, and API security tests (`tsx --test`) |
+| `npm test` | Runs all unit, persona, streak & API security tests (`tsx --test`) |
 
 ---
 
 <div align="center">
-  <sub>Built with React 19, TypeScript, Tailwind CSS v4, Express, Firebase, and Gemini AI.</sub>
+  <sub>Built with React 19 · TypeScript · Tailwind CSS v4 · WebGPU · Express · Firebase · Gemini AI</sub>
 </div>
