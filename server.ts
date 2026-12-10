@@ -1,7 +1,6 @@
 import express, { Request, Response, NextFunction } from "express";
+import fs from "fs";
 import path from "path";
-import { fileURLToPath } from "url";
-import { createServer as createViteServer } from "vite";
 import dotenv from "dotenv";
 import { GoogleGenAI } from "@google/genai";
 import { z } from "zod";
@@ -23,11 +22,8 @@ if (!bootApiKey || bootApiKey === "MY_GEMINI_API_KEY" || bootApiKey.trim().lengt
   console.log("✅ [Boot] GEMINI_API_KEY is active and verified for server-side Gemini generation.");
 }
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const SERVER_START_TIME = new Date().toISOString();
 
 // 1. Strict Request Body Limits (256kb to eliminate memory-exhaustion DoS attacks)
@@ -1062,14 +1058,20 @@ app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
 
 // 13. Vite Middleware for Dev and Static Production Serving
 async function startServer() {
-  if (process.env.NODE_ENV !== "production") {
+  const distPath = path.resolve(process.cwd(), "dist");
+  const isBundledServer = Boolean(process.argv[1] && process.argv[1].endsWith(".cjs"));
+  const isProduction =
+    process.env.NODE_ENV === "production" ||
+    (isBundledServer && fs.existsSync(path.join(distPath, "index.html")));
+
+  if (!isProduction) {
+    const { createServer: createViteServer } = await import("vite");
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: "spa",
     });
     app.use(vite.middlewares);
   } else {
-    const distPath = path.join(process.cwd(), "dist");
     app.use(express.static(distPath));
     app.get("*", (_req: Request, res: Response) => {
       res.sendFile(path.join(distPath, "index.html"));
@@ -1081,4 +1083,7 @@ async function startServer() {
   });
 }
 
-startServer();
+startServer().catch((err) => {
+  console.error("[Fatal Boot Error]", err);
+  process.exit(1);
+});
